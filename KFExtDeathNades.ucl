@@ -1,0 +1,1 @@
+Mutator=(ClassName=KFExtDeathNades.DeathNades,GroupName=KFExtDeathNades,IconMaterialName=MutatorArt.nosym,FriendlyName=KFExtDeathNades.DeathNades.FriendlyName,Description=KFExtDeathNades.DeathNades.Description,FallbackName="Death grenades",FallbackDesc="Stock grenade explosions on zed deaths. Server-only; configurable during play.")

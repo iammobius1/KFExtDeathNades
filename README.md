@@ -131,3 +131,8 @@ INI and section above.
 
 The compiler uses a disposable SDK copy; the compiled UnrealScript package runs
 on Linux.
+
+## License
+
+This mod's original source code and documentation are licensed under
+**GPL-3.0-only**. See [LICENSE](LICENSE) for the full license text.

@@ -1,52 +1,23 @@
-# Death grenades
+# Death Grenades
 
-Make zeds explode on death, with per-family chances, chain reactions and optional
-player damage. Uses stock KF1 effects; clients need no download.
-
-## Install
-
-1. [Compile the package](DEVELOPMENT.md), then stop the server and copy
-   `KFExtDeathNades.u` and `KFExtDeathNades.ucl` to its `System/` directory.
-2. Add `KFExtDeathNades.DeathNades` to the startup URL's comma-separated
-   `Mutator` list.
-3. Optionally copy `KFExtDeathNades.ini.example` to `System/KFExtDeathNades.ini`.
-   Keep your existing INI when upgrading.
-4. Start the server.
-
-```text
-KF-WestLondon?game=KFMod.KFGameType?Mutator=KFExtDeathNades.DeathNades
-```
-
-Do not add this package to `ServerPackages`. It runs independently of the native
-extension; stock progression restrictions still apply on stock servers.
-Remove its startup entry and restart to uninstall. Do not load the old
-`KFExtServerMods.DeathNades` alongside it.
+Killed zeds can explode and set off nearby zeds. Choose the chance and chain permission for each family, the types of killing blow that trigger a burst, and whether players can take damage. Stock clients see the grenade effects without a download.
 
 ## Configure
 
-In stock WebAdmin or ModernAdmin, open **Configuration & maps → Death grenades**.
-Settings use standard PlayInfo and are grouped by purpose:
+Open the **Death grenades** sections in stock WebAdmin or ModernAdmin. By default the listed stock zeds explode and can chain. Player damage, player-death bursts and environmental deaths are off.
 
-| Section | Controls |
+| Setting | Starting value |
 | --- | --- |
-| General | Enable; fuse; environment/unattributed deaths |
-| Player effects | Player damage; player death chance; player chains |
-| Zed eligibility | Explosion chance and chain permission for each zed family |
-| Damage triggers | Bullets, explosions, fire, melee, zed attacks, other damage |
-| Blast | Damage and radius |
-| Shrapnel | Minimum/maximum count and fragment damage |
+| Fuse | 1.5 seconds with compiled defaults, 0.25 seconds with the example INI |
+| Blast | 300 damage, 420-unit radius |
+| Shrapnel | 5–10 damaging fragments, 25 base damage each. Set both counts to 0 for blast only. |
 
-**Saves affect subsequent deaths immediately.** Queued explosions retain their
-captured settings. Manual INI edits require a restart.
+Saved settings apply to new bursts. An explosion already queued keeps its settings. [Family chances, damage triggers and shrapnel](docs/CONFIGURATION.md)
 
-Defaults: stock zed families explode at 100% with chains enabled; player damage,
-player deaths and environment deaths are off. The compiled fuse is **1.5 seconds**;
-the example INI uses **0.25 seconds**.
+## Install
 
-See [configuration and damage rules](docs/CONFIGURATION.md) for defaults, recipes,
-fragment behavior and interactions. A family's explosion chance controls whether
-its death creates another burst, not whether it can take damage. Visual fragment
-counts on stock clients do not track the configured server damage fragments.
+1. [Build with the KF1 SDK](DEVELOPMENT.md). Stop the server and copy `KFExtDeathNades.u` and `KFExtDeathNades.ucl` into `System/`.
+2. Add `KFExtDeathNades.DeathNades` to the startup URL's `?Mutator=` list and any map-vote profiles that should run it. Leave it out of `ServerPackages`.
+3. For the short fuse, copy the example to `System/KFExtDeathNades.ini` on first install. Start the server. [Example INI](KFExtDeathNades.ini.example)
 
-[Build instructions](DEVELOPMENT.md) ·
 [GPL-3.0-only](LICENSE)

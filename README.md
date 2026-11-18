@@ -12,7 +12,11 @@ Open the **Death grenades** sections in stock WebAdmin or ModernAdmin. By defaul
 | Blast | 300 damage, 420-unit radius |
 | Shrapnel | 5–10 damaging fragments, 25 base damage each. Set both counts to 0 for blast only. |
 
-Saved settings apply to new bursts. An explosion already queued keeps its settings. [Family chances, damage triggers and shrapnel](docs/CONFIGURATION.md)
+## An occasional exploding Clot
+
+In **Zed eligibility**, set the Clot chance to **25%** and every other family's chance to **0%**. Leave **Bullets** enabled under **Damage triggers**. With these settings a player shooting a Clot can start a burst. **Clot: allow chain explosion** decides what happens if that burst kills another Clot. Enabled gives the second Clot its own 25% roll. Disabled ends the chain there. Both Clots can still take blast damage.
+
+Saving a new fuse or fragment count affects the next burst. An already-queued burst keeps its fuse and damage settings. Stock clients draw their usual cosmetic shrapnel even when the server's damaging fragment count is zero. [Family chances, damage triggers and shrapnel](docs/CONFIGURATION.md)
 
 ## Install
 

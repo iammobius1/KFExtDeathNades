@@ -1,4 +1,3 @@
-// Independent of KFExtDoubleKills and the native server extension.
 class DeathNades extends Mutator;
 
 static function FillPlayInfo(PlayInfo PI)

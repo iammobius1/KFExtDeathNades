@@ -3,7 +3,7 @@
 [Install](../README.md)
 
 Settings are saved to `System/KFExtDeathNades.ini`, section
-`[KFExtDeathNades.Rules]`. WebAdmin and ModernAdmin expose all 40 fields through
+`[KFExtDeathNades.Rules]`. WebAdmin exposes all 40 fields through
 standard PlayInfo. Saving one section leaves the others unchanged.
 
 ## Defaults and ranges
@@ -50,7 +50,7 @@ normal death callbacks may not trigger bursts.
 
 | Change | Takes effect |
 | --- | --- |
-| Save through WebAdmin/ModernAdmin | Subsequent deaths; no restart or map change. |
+| Save through WebAdmin | Subsequent deaths; no restart or map change. |
 | Disable the mod | Stops new bursts. Already queued bursts still fire. |
 | Change blast, fuse, fragments or player protection | New bursts. Queued bursts and in-flight fragments retain captured values. |
 | Change family/chance/chain filters | New deaths, including deaths caused by an older burst. |

@@ -4,7 +4,7 @@ Killed zeds can explode and set off nearby zeds. Choose the chance and chain per
 
 ## Configure
 
-Open the **Death grenades** sections in stock WebAdmin or ModernAdmin. By default the listed stock zeds explode and can chain. Player damage, player-death bursts and environmental deaths are off.
+Open the **Death grenades** sections in WebAdmin. By default the listed stock zeds explode and can chain. Player damage, player-death bursts and environmental deaths are off.
 
 | Setting | Starting value |
 | --- | --- |
